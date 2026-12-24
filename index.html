@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Polla Srujan Kumar — AI Engineer &amp; Full-Stack Builder</title>
+    <meta
+      name="description"
+      content="Portfolio of Polla Srujan Kumar, B.Tech AI &amp; DS student at Amrita Vishwa Vidyapeetham. Building Generative AI apps, FastAPI backends, and LLM workflows."
+    />
+    <meta name="author" content="Polla Srujan Kumar" />
+    <meta name="theme-color" content="#e50914" />
+
+    <!-- Open Graph / WhatsApp & LinkedIn Share Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Polla Srujan Kumar — AI Engineer &amp; Builder" />
+    <meta
+      property="og:description"
+      content="Explore my AI &amp; LLM projects (AI PPT Builder, CodeFlex, Aura Study), NPTEL Java Elite certification, and hackathon wins."
+    />
+    <meta property="og:url" content="https://pollasrujan0025.github.io/" />
+    <meta property="og:image" content="https://pollasrujan0025.github.io/assets/profile.jpeg" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Polla Srujan Kumar — AI Engineer &amp; Builder" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Polla Srujan Kumar — Generative AI, FastAPI, LLM Workflows &amp; Hackathons."
+    />
+    <meta name="twitter:image" content="https://pollasrujan0025.github.io/assets/profile.jpeg" />
+
+    <!-- Custom Inline SVG Favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CradialGradient id='g' cx='50%25' cy='50%25' r='50%25'%3E%3Cstop offset='0%25' stop-color='%23ff1a1a' stop-opacity='1'/%3E%3Cstop offset='55%25' stop-color='%23e50914' stop-opacity='0.85'/%3E%3Cstop offset='100%25' stop-color='%23e50914' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23050505'/%3E%3Crect x='1.5' y='1.5' width='61' height='61' rx='12.5' fill='none' stroke='%23e50914' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='28' y='41' text-anchor='middle' font-family='Arial Black,Impact,sans-serif' font-weight='900' font-size='28' letter-spacing='1' fill='%23ffffff'%3EPS%3C/text%3E%3Ccircle cx='50' cy='48' r='8' fill='url(%23g)'/%3E%3Ccircle cx='50' cy='48' r='4.2' fill='%23e50914'/%3E%3C/svg%3E"
+    />
+
+    <!-- Google Fonts: Anton (Display) & Space Grotesk (Body / UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css?v=13" />
+  </head>
+  <body class="is-preloading">
+    <!-- Cinematic Preloader -->
+    <div
+      id="preloader"
+      class="preloader"
+      role="status"
+      aria-live="polite"
+      aria-label="Loading portfolio"
+    >
+      <div class="preloader-inner">
+        <div class="preloader-counter" aria-hidden="true">
+          <span id="preloader-percent">0</span><span class="preloader-percent-sign">%</span>
+        </div>
+        <p class="preloader-tagline">
+          BUILDING APPLIED AI &amp; AGENT-POWERED SYSTEMS
+        </p>
+        <div class="preloader-spacer" aria-hidden="true"></div>
+      </div>
+      <div class="preloader-progress-track" aria-hidden="true">
+        <div class="preloader-progress-bar" id="preloader-progress-bar"></div>
+      </div>
+    </div>
+
+    <!-- Ambient Rising Crimson Embers Canvas -->
+    <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+    <!-- Sticky Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-container">
+        <a
+          href="#hero"
+          class="brand-mark"
+          id="brand-link"
+          aria-label="Polla Srujan — Back to top"
+        >
+          POLLA SRUJAN<span class="brand-dot" aria-hidden="true">.</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="hamburger-line" aria-hidden="true"></span>
+          <span class="hamburger-line" aria-hidden="true"></span>
+          <span class="hamburger-line" aria-hidden="true"></span>
+        </button>
+
+        <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#capabilities" class="nav-link">Capabilities</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#certificates" class="nav-link">Certificates</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="site-main">
+      <!-- Hero Section -->
+      <section id="hero" class="section section-hero" aria-labelledby="hero-title">
+        <div class="container hero-container">
+          <div class="hero-grid">
+            <div class="hero-content">
+              <span class="hero-eyebrow">PORTFOLIO &bull; 2026</span>
+              <h1 id="hero-title" class="hero-title">
+                POLLA SRUJAN KUMAR
+              </h1>
+              <p class="hero-subtitle">
+                AI Engineer &bull; B.Tech Artificial Intelligence &amp; Data Science, Amrita Vishwa Vidyapeetham
+              </p>
+              <p class="hero-pitch">
+                Building LLM-powered tools, FastAPI backends, and real-world agentic apps.
+              </p>
+              <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                  View Projects
+                </a>
+                <a
+                  href="https://github.com/pollasrujan0025"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-visual">
+              <div class="portrait-stage">
+                <div class="portrait-glow" aria-hidden="true"></div>
+                <div class="portrait-halo-ring" aria-hidden="true"></div>
+                <div class="portrait-glow-core" aria-hidden="true"></div>
+                <div class="portrait-float">
+                  <div class="portrait-frame tilt-surface" data-tilt data-tilt-max="9">
+                    <img
+                      src="./assets/profile.jpeg"
+                      alt="Portrait of Polla Srujan Kumar"
+                      class="portrait-image"
+                      width="480"
+                      height="580"
+                    />
+                    <div class="portrait-vignette" aria-hidden="true"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-stats" aria-label="Highlights">
+            <article class="stat-card tilt-surface" data-tilt data-tilt-max="10">
+              <p class="stat-value" data-count-target="3" data-count-suffix="+">3+</p>
+              <p class="stat-label">Live AI &amp; Web Projects</p>
+            </article>
+            <article class="stat-card tilt-surface" data-tilt data-tilt-max="10">
+              <p class="stat-value" data-count-target="1" data-count-suffix="">1</p>
+              <p class="stat-label">ISRO Hackathon 2026</p>
+            </article>
+            <article class="stat-card tilt-surface" data-tilt data-tilt-max="10">
+              <p class="stat-value" data-count-target="2026" data-count-suffix="">2026</p>
+              <p class="stat-label">AI &amp; Hackathon Builder</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section section-projects" aria-labelledby="projects-title">
+        <div class="container">
+          <header class="section-header" data-reveal>
+            <span class="section-eyebrow">PORTFOLIO SHOWCASE</span>
+            <h2 id="projects-title" class="section-heading">SELECTED WORK</h2>
+            <div class="section-accent-line" aria-hidden="true"></div>
+          </header>
+
+          <div class="projects-grid">
+            <!-- Project 1: AI PPT Builder -->
+            <article class="project-card" data-tilt data-tilt-max="7" data-reveal>
+              <div class="project-banner project-banner--1" aria-hidden="true">
+                <div class="project-banner-grid"></div>
+                <div class="project-banner-orb"></div>
+                <span class="project-index">01</span>
+                <span class="project-domain">GENERATIVE DECKS</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">AI PPT Builder</h3>
+                <p class="project-desc">
+                  Stateless AI presentation generator with multi-language decks, CSS animations, Viva Q&amp;A, speaker notes, team presenter splits, and .pptx export.
+                </p>
+                <ul class="tech-pills" aria-label="Technologies used">
+                  <li class="tech-pill">FastAPI</li>
+                  <li class="tech-pill">Gemini API</li>
+                  <li class="tech-pill">Python</li>
+                  <li class="tech-pill">HTML/CSS</li>
+                </ul>
+                <div class="project-actions">
+                  <a
+                    href="https://ai-ppt-builder-6ey1.onrender.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary btn-sm"
+                  >
+                    <span class="live-dot" aria-hidden="true"></span>
+                    Live Demo
+                  </a>
+                  <a
+                    href="https://github.com/pollasrujan0025/ai-ppt-builder"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-sm"
+                  >
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: CodeFlex -->
+            <article class="project-card" data-tilt data-tilt-max="7" data-reveal>
+              <div class="project-banner project-banner--2" aria-hidden="true">
+                <div class="project-banner-grid"></div>
+                <div class="project-banner-orb"></div>
+                <span class="project-index">02</span>
+                <span class="project-domain">CODE VERIFICATION</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">CodeFlex</h3>
+                <p class="project-desc">
+                  AI code-grounded technical interviewer and resume-to-repository verifier powered by Gemini and FastAPI.
+                </p>
+                <ul class="tech-pills" aria-label="Technologies used">
+                  <li class="tech-pill">Python</li>
+                  <li class="tech-pill">FastAPI</li>
+                  <li class="tech-pill">Pydantic</li>
+                  <li class="tech-pill">Gemini API</li>
+                </ul>
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/pollasrujan0025/CodeFlex"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-sm"
+                  >
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: Aura Study -->
+            <article class="project-card" data-tilt data-tilt-max="7" data-reveal>
+              <div class="project-banner project-banner--3" aria-hidden="true">
+                <div class="project-banner-grid"></div>
+                <div class="project-banner-orb"></div>
+                <span class="project-index">03</span>
+                <span class="project-badge project-badge--dev">IN DEVELOPMENT</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Aura Study</h3>
+                <p class="project-desc">
+                  Full-stack all-in-one AI study web application with a FastAPI backend and interactive right-side chat interface.
+                </p>
+                <ul class="tech-pills" aria-label="Technologies used">
+                  <li class="tech-pill">FastAPI</li>
+                  <li class="tech-pill">Uvicorn</li>
+                  <li class="tech-pill">Pydantic</li>
+                  <li class="tech-pill">JavaScript</li>
+                </ul>
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/pollasrujan0025/Aura-Study"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-sm"
+                  >
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4: SmartDukaan -->
+            <article class="project-card" data-tilt data-tilt-max="7" data-reveal>
+              <div class="project-banner project-banner--4" aria-hidden="true">
+                <div class="project-banner-grid"></div>
+                <div class="project-banner-orb"></div>
+                <span class="project-index">04</span>
+                <span class="project-domain">COMMERCE APP</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">SmartDukaan</h3>
+                <p class="project-desc">
+                  Project repository showcasing practical application development and problem-solving.
+                </p>
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/pollasrujan0025/SmartDukaan"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-sm"
+                  >
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 5: CropConnect -->
+            <article class="project-card" data-tilt data-tilt-max="7" data-reveal>
+              <div class="project-banner project-banner--5" aria-hidden="true">
+                <div class="project-banner-grid"></div>
+                <div class="project-banner-orb"></div>
+                <span class="project-index">05</span>
+                <span class="project-domain">AGRITECH</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">CropConnect</h3>
+                <p class="project-desc">
+                  Project repository focused on real-world agricultural connectivity and tech-driven solutions.
+                </p>
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/pollasrujan0025/CropConnect"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-sm"
+                  >
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section section-about" aria-labelledby="about-title">
+        <div class="container">
+          <div class="about-grid" data-reveal>
+            <div class="about-content">
+              <header class="section-header section-header--compact">
+                <span class="section-eyebrow">ABOUT ME</span>
+                <h2 id="about-title" class="section-heading">WHO I AM</h2>
+                <div class="section-accent-line" aria-hidden="true"></div>
+              </header>
+
+              <div class="about-bio">
+                <p>
+                  I&rsquo;m a 2nd-year B.Tech student in Artificial Intelligence &amp; Data Science at
+                  <strong>Amrita Vishwa Vidyapeetham (Nagercoil Campus)</strong> and an aspiring AI Engineer focused on
+                  turning modern language models into fast, dependable software.
+                </p>
+                <p>
+                  I focus on building practical LLM applications and FastAPI backends, and participated in the
+                  <strong>ISRO Bharatiya Antariksh Hackathon 2026</strong> to turn ideas into working prototypes.
+                </p>
+              </div>
+
+              <ul class="about-highlights" aria-label="Hackathon highlight">
+                <li class="highlight-pill">
+                  <span class="highlight-dot" aria-hidden="true"></span>
+                  ISRO Bharatiya Antariksh Hackathon 2026
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-visual">
+              <div class="badge-stage" id="badgeStage">
+                <div class="badge-lanyard-wrap" id="badgePivot">
+                  <div class="lanyard-strap" id="lanyardStrap"></div>
+                  <div class="lanyard-clip">
+                    <div class="clip-body"></div>
+                    <div class="clip-ring"></div>
+                  </div>
+                  <div class="id-card-perspective" id="idCardTrigger">
+                    <div class="id-card-inner" id="idCardInner">
+                      <!-- FRONT FACE -->
+                      <div class="id-card-face id-card-front">
+                        <div class="card-slot"></div>
+                        <div class="card-photo-ring">
+                          <img src="./assets/profile.jpeg" alt="Polla Srujan Kumar" draggable="false" />
+                        </div>
+                        <span class="card-pill">AI ENGINEER &bull; 2026</span>
+                        <h3 class="card-name">Polla Srujan Kumar</h3>
+                        <p class="card-degree">B.Tech Artificial Intelligence &amp; Data Science</p>
+                        <p class="card-uni">AMRITA VISHWA VIDYAPEETHAM</p>
+                      </div>
+                      <!-- BACK FACE -->
+                      <div class="id-card-face id-card-back">
+                        <div class="card-slot"></div>
+                        <span class="card-pill">VERIFIED BUILDER</span>
+                        <h4 class="card-back-title">CORE FOCUS</h4>
+                        <p class="card-back-text">Generative AI &bull; FastAPI &bull; LLM Workflows</p>
+                        <div class="card-back-divider"></div>
+                        <p class="card-back-meta">ISRO Bharatiya Antariksh Hackathon 2026</p>
+                        <p class="card-back-meta">github.com/pollasrujan0025</p>
+                        <p class="card-back-meta">pollasrujan0025@gmail.com</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p class="badge-hint">DRAG &middot; CLICK TO FLIP</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Capabilities Section -->
+      <section id="capabilities" class="section section-capabilities" aria-labelledby="capabilities-title">
+        <div class="container">
+          <header class="section-header section-header--centered" data-reveal>
+            <span class="section-eyebrow">CAPABILITIES</span>
+            <h2 id="capabilities-title" class="section-heading">WHAT I BUILD</h2>
+            <div class="section-accent-line section-accent-line--center" aria-hidden="true"></div>
+          </header>
+
+          <div class="capabilities-accordion" data-accordion data-reveal>
+            <article class="capability-item">
+              <h3 class="capability-heading">
+                <button
+                  type="button"
+                  class="capability-trigger"
+                  aria-expanded="false"
+                  aria-controls="cap-panel-1"
+                  id="cap-trigger-1"
+                >
+                  <span class="capability-title-group">
+                    <span class="capability-index">01</span>
+                    <span class="capability-title">Applied AI &amp; LLM Apps</span>
+                  </span>
+                  <span class="capability-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </span>
+                </button>
+              </h3>
+              <div
+                class="capability-panel"
+                id="cap-panel-1"
+                role="region"
+                aria-labelledby="cap-trigger-1"
+              >
+                <div class="capability-panel-inner">
+                  <p class="capability-desc">
+                    Building Gemini-powered workflows, prompt engineering pipelines, and agentic tools.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="capability-item">
+              <h3 class="capability-heading">
+                <button
+                  type="button"
+                  class="capability-trigger"
+                  aria-expanded="false"
+                  aria-controls="cap-panel-2"
+                  id="cap-trigger-2"
+                >
+                  <span class="capability-title-group">
+                    <span class="capability-index">02</span>
+                    <span class="capability-title">Backend APIs with FastAPI</span>
+                  </span>
+                  <span class="capability-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </span>
+                </button>
+              </h3>
+              <div
+                class="capability-panel"
+                id="cap-panel-2"
+                role="region"
+                aria-labelledby="cap-trigger-2"
+              >
+                <div class="capability-panel-inner">
+                  <p class="capability-desc">
+                    Designing clean, modular REST APIs with Python, Pydantic validation, and Uvicorn.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="capability-item">
+              <h3 class="capability-heading">
+                <button
+                  type="button"
+                  class="capability-trigger"
+                  aria-expanded="false"
+                  aria-controls="cap-panel-3"
+                  id="cap-trigger-3"
+                >
+                  <span class="capability-title-group">
+                    <span class="capability-index">03</span>
+                    <span class="capability-title">Rapid Hackathon Prototyping</span>
+                  </span>
+                  <span class="capability-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </span>
+                </button>
+              </h3>
+              <div
+                class="capability-panel"
+                id="cap-panel-3"
+                role="region"
+                aria-labelledby="cap-trigger-3"
+              >
+                <div class="capability-panel-inner">
+                  <p class="capability-desc">
+                    Taking ideas from concept to deployed MVP on platforms like Render and GitHub Pages.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="capability-item">
+              <h3 class="capability-heading">
+                <button
+                  type="button"
+                  class="capability-trigger"
+                  aria-expanded="false"
+                  aria-controls="cap-panel-4"
+                  id="cap-trigger-4"
+                >
+                  <span class="capability-title-group">
+                    <span class="capability-index">04</span>
+                    <span class="capability-title">Technical Workshops &amp; Community</span>
+                  </span>
+                  <span class="capability-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </span>
+                </button>
+              </h3>
+              <div
+                class="capability-panel"
+                id="cap-panel-4"
+                role="region"
+                aria-labelledby="cap-trigger-4"
+              >
+                <div class="capability-panel-inner">
+                  <p class="capability-desc">
+                    Leading AI tool sessions, technical workshops, and student developer events.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section section-skills" aria-labelledby="skills-title">
+        <div class="container">
+          <header class="section-header section-header--centered" data-reveal>
+            <span class="section-eyebrow">TECHNICAL ARSENAL</span>
+            <h2 id="skills-title" class="section-heading">SKILLS &amp; TOOLKIT</h2>
+            <div class="section-accent-line section-accent-line--center" aria-hidden="true"></div>
+          </header>
+
+          <div class="skills-grid">
+            <!-- Skill Category 1: AI & Machine Learning -->
+            <article class="skill-card tilt-surface" data-tilt data-tilt-max="8" data-reveal>
+              <div class="skill-card-header">
+                <span class="skill-card-index">01</span>
+                <h3 class="skill-card-title">AI &amp; Machine Learning</h3>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-item">Generative AI</li>
+                <li class="skill-item">Gemini API (google-genai)</li>
+                <li class="skill-item">Prompt Engineering</li>
+                <li class="skill-item">LLM Workflows</li>
+                <li class="skill-item">Neural Networks &amp; Deep Learning</li>
+              </ul>
+            </article>
+
+            <!-- Skill Category 2: Backend & Languages -->
+            <article class="skill-card tilt-surface" data-tilt data-tilt-max="8" data-reveal>
+              <div class="skill-card-header">
+                <span class="skill-card-index">02</span>
+                <h3 class="skill-card-title">Backend &amp; Languages</h3>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-item">Python</li>
+                <li class="skill-item">FastAPI</li>
+                <li class="skill-item">Uvicorn</li>
+                <li class="skill-item">Pydantic</li>
+                <li class="skill-item">REST APIs</li>
+                <li class="skill-item">httpx</li>
+                <li class="skill-item">SQL / DBMS</li>
+              </ul>
+            </article>
+
+            <!-- Skill Category 3: Frontend & Web -->
+            <article class="skill-card tilt-surface" data-tilt data-tilt-max="8" data-reveal>
+              <div class="skill-card-header">
+                <span class="skill-card-index">03</span>
+                <h3 class="skill-card-title">Frontend &amp; Web</h3>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-item">HTML5</li>
+                <li class="skill-item">CSS3</li>
+                <li class="skill-item">JavaScript</li>
+                <li class="skill-item">Responsive UI</li>
+                <li class="skill-item">Canvas Animations</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="toolkit-wrap" data-reveal>
+            <span class="toolkit-label">TOOLKIT</span>
+            <ul class="toolkit-list" aria-label="Developer toolkit">
+              <li class="toolkit-pill">Git</li>
+              <li class="toolkit-pill">GitHub</li>
+              <li class="toolkit-pill">Render</li>
+              <li class="toolkit-pill">VS Code</li>
+              <li class="toolkit-pill">PowerShell</li>
+              <li class="toolkit-pill">Postman / Swagger UI</li>
+              <li class="toolkit-pill">MATLAB</li>
+              <li class="toolkit-pill">Qiskit</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certificates Section -->
+      <section id="certificates" class="section section-certificates" aria-labelledby="certificates-title">
+        <div class="container">
+          <header class="section-header section-header--centered" data-reveal>
+            <span class="section-eyebrow">VERIFIED CREDENTIALS</span>
+            <h2 id="certificates-title" class="section-heading">CERTIFICATIONS</h2>
+            <div class="section-accent-line section-accent-line--center" aria-hidden="true"></div>
+          </header>
+
+          <div class="certs-grid">
+            <!-- Certificate 1: NPTEL Programming in Java (Elite) -->
+            <article class="cert-card tilt-surface" data-tilt data-tilt-max="6" data-reveal>
+              <div class="cert-thumb">
+                <div class="cert-thumb-fallback" aria-hidden="true">
+                  <span class="cert-thumb-grid"></span>
+                  <span class="cert-thumb-tag">CERT-01 // NPTEL</span>
+                </div>
+                <img
+                  src="./assets/certs/nptel-java.jpg"
+                  alt="Programming in Java (Elite) certificate"
+                  class="cert-thumb-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="cert-body">
+                <span class="cert-pill">NPTEL &bull; IIT KHARAGPUR &bull; 2026</span>
+                <h3 class="cert-title">Programming in Java (Elite)</h3>
+                <p class="cert-desc">
+                  Completed a 12-week proctored course in Programming in Java, earning an Elite certification with a consolidated score of 82% (25/25 assignments, 57/75 exam). Demonstrated strong fundamentals in core Java and object-oriented programming.
+                </p>
+                <div class="cert-actions">
+                  <button
+                    type="button"
+                    class="btn btn-outline btn-sm cert-view-btn"
+                    data-cert-title="Programming in Java (Elite)"
+                    data-cert-issuer="NPTEL • IIT KHARAGPUR • 2026"
+                    data-cert-img="./assets/certs/nptel-java.jpg"
+                  >
+                    View Certificate
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Certificate 2: Smart Amrita Hackathon – The Echelon 2026 (1st Place) -->
+            <article class="cert-card tilt-surface" data-tilt data-tilt-max="6" data-reveal>
+              <div class="cert-thumb">
+                <div class="cert-thumb-fallback" aria-hidden="true">
+                  <span class="cert-thumb-grid"></span>
+                  <span class="cert-thumb-tag">CERT-02 // ECHELON 2026</span>
+                </div>
+                <img
+                  src="./assets/certs/echelon-2026.jpg"
+                  alt="Smart Amrita Hackathon – The Echelon 2026 (1st Place) certificate"
+                  class="cert-thumb-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="cert-body">
+                <span class="cert-pill">FIRST PLACE &bull; SEP 2026</span>
+                <h3 class="cert-title">Smart Amrita Hackathon &ndash; The Echelon 2026 (1st Place)</h3>
+                <p class="cert-desc">
+                  Won First Place with Team Spirit at The Echelon 2026, a 24-hour creativity and engineering challenge at Amrita Vishwa Vidyapeetham, Nagercoil. Collaborated under tight deadlines to build and pitch a practical tech solution.
+                </p>
+                <div class="cert-actions">
+                  <button
+                    type="button"
+                    class="btn btn-outline btn-sm cert-view-btn"
+                    data-cert-title="Smart Amrita Hackathon – The Echelon 2026 (1st Place)"
+                    data-cert-issuer="FIRST PLACE • SEP 2026"
+                    data-cert-img="./assets/certs/echelon-2026.jpg"
+                  >
+                    View Certificate
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Certificate 3: CYBERATHON '26 – Cybersecurity Hackathon -->
+            <article class="cert-card tilt-surface" data-tilt data-tilt-max="6" data-reveal>
+              <div class="cert-thumb">
+                <div class="cert-thumb-fallback" aria-hidden="true">
+                  <span class="cert-thumb-grid"></span>
+                  <span class="cert-thumb-tag">CERT-03 // CYBERATHON '26</span>
+                </div>
+                <img
+                  src="./assets/certs/cyberathon-2026.png"
+                  alt="CYBERATHON '26 – Cybersecurity Hackathon certificate"
+                  class="cert-thumb-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="cert-body">
+                <span class="cert-pill">PARTICIPATION &bull; JUN 2026</span>
+                <h3 class="cert-title">CYBERATHON &rsquo;26 &ndash; Cybersecurity Hackathon</h3>
+                <p class="cert-desc">
+                  Actively participated in CYBERATHON &rsquo;26 on 22 June 2026, exploring real-world cybersecurity challenges and problem-solving. Recognized for technical interest and hands-on teamwork throughout the competition.
+                </p>
+                <div class="cert-actions">
+                  <button
+                    type="button"
+                    class="btn btn-outline btn-sm cert-view-btn"
+                    data-cert-title="CYBERATHON '26 – Cybersecurity Hackathon"
+                    data-cert-issuer="PARTICIPATION • JUN 2026"
+                    data-cert-img="./assets/certs/cyberathon-2026.png"
+                  >
+                    View Certificate
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Certificate 4: Annual Sports Meet 2026 – Table Tennis (Runner-Up) -->
+            <article class="cert-card tilt-surface" data-tilt data-tilt-max="6" data-reveal>
+              <div class="cert-thumb">
+                <div class="cert-thumb-fallback" aria-hidden="true">
+                  <span class="cert-thumb-grid"></span>
+                  <span class="cert-thumb-tag">CERT-04 // SPORTS MEET 2026</span>
+                </div>
+                <img
+                  src="./assets/certs/sports-tt-2026.jpg"
+                  alt="Annual Sports Meet 2026 – Table Tennis (Runner-Up) certificate"
+                  class="cert-thumb-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="cert-body">
+                <span class="cert-pill">RUNNER-UP &bull; 2026</span>
+                <h3 class="cert-title">Annual Sports Meet 2026 &ndash; Table Tennis (Runner-Up)</h3>
+                <p class="cert-desc">
+                  Secured the Runner-Up position (Silver Medal) in Table Tennis at the Amrita Nagercoil Annual Sports Meet 2026. Reflects competitive focus, consistency, and sportsmanship alongside technical academics.
+                </p>
+                <div class="cert-actions">
+                  <button
+                    type="button"
+                    class="btn btn-outline btn-sm cert-view-btn"
+                    data-cert-title="Annual Sports Meet 2026 – Table Tennis (Runner-Up)"
+                    data-cert-issuer="RUNNER-UP • 2026"
+                    data-cert-img="./assets/certs/sports-tt-2026.jpg"
+                  >
+                    View Certificate
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section section-contact" aria-labelledby="contact-title">
+        <div class="contact-glow" aria-hidden="true"></div>
+        <div class="container contact-container" data-reveal>
+          <span class="section-eyebrow">GET IN TOUCH</span>
+          <h2 id="contact-title" class="contact-heading">LET&rsquo;S BUILD SOMETHING</h2>
+          <p class="contact-subtext">
+            Open to AI Engineering internships, hackathon teams, and interesting LLM projects.
+          </p>
+
+          <div class="contact-actions">
+            <a
+              href="https://github.com/pollasrujan0025"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              GITHUB
+            </a>
+            <a
+              href="https://www.linkedin.com/in/polla-srujan-kumar-568b89382"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              LINKEDIN
+            </a>
+          </div>
+
+          <div class="contact-pills">
+            <a href="mailto:pollasrujan0025@gmail.com" class="contact-pill">
+              <span class="contact-pill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </span>
+              <span class="contact-pill-text">
+                <span class="contact-pill-label">EMAIL</span>
+                <span class="contact-pill-value">pollasrujan0025@gmail.com</span>
+              </span>
+            </a>
+
+            <a href="tel:+917997531024" class="contact-pill">
+              <span class="contact-pill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <span class="contact-pill-text">
+                <span class="contact-pill-label">CALL</span>
+                <span class="contact-pill-value">+91 7997531024</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-container">
+        <p class="footer-copy">
+          &copy; <span id="current-year">2026</span> Polla Srujan Kumar &bull; Built with HTML, CSS &amp; JS
+        </p>
+        <a href="#hero" class="back-to-top" id="back-to-top">
+          Back to Top <span aria-hidden="true">&uarr;</span>
+        </a>
+      </div>
+    </footer>
+
+    <!-- Certificate Lightbox Modal -->
+    <div
+      id="certModal"
+      class="cert-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="certModalTitle"
+      aria-hidden="true"
+    >
+      <div class="cert-modal-dialog">
+        <header class="cert-modal-header">
+          <div class="cert-modal-meta">
+            <span class="cert-pill" id="certModalIssuer">ISSUER &bull; 2026</span>
+            <h3 class="cert-modal-title" id="certModalTitle">Certificate Preview</h3>
+          </div>
+          <button
+            type="button"
+            class="cert-modal-close"
+            id="certModalClose"
+            aria-label="Close certificate preview"
+          >
+            &times;
+          </button>
+        </header>
+        <div class="cert-modal-stage">
+          <img
+            src=""
+            alt=""
+            class="cert-modal-img"
+            id="certModalImg"
+          />
+          <div class="cert-modal-empty" id="certModalEmpty" hidden>
+            <span class="cert-thumb-tag">IMAGE NOT FOUND</span>
+            <p class="cert-modal-empty-text">
+              Add your certificate file at <code id="certModalPath">./assets/certs/cert-1.jpg</code> to preview it here.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="script.js?v=13" defer></script>
+  </body>
+</html>
